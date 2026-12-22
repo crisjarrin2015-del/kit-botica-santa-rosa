@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pide tu Kit Verano Protegido | Botica Santa Rosa</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Botica Santa Rosa</h1>
+    <p class="subtitulo">Pide tu Kit Verano Protegido</p>
+  </header>
+
+  <main class="contenedor">
+    <!-- Tarjeta principal del kit -->
+    <section class="tarjeta tarjeta-kit" aria-labelledby="titulo-kit">
+      <div class="kit-cabecera">
+        <h2 id="titulo-kit">Kit Verano Protegido – <span id="precio-kit-texto">S/ 79.90</span></h2>
+      </div>
+      <p class="kit-intro">Ya viene armado y listo para ti. Incluye:</p>
+      <ul id="lista-productos" class="lista-productos">
+        <!-- Se llena automáticamente desde script.js -->
+      </ul>
+      <p id="texto-ahorro" class="texto-ahorro">
+        Por separado: S/ 86.30. Ahorras S/ 6.40
+      </p>
+    </section>
+
+    <!-- Selección del pedido -->
+    <section class="tarjeta" aria-label="Arma tu pedido">
+      <div class="campo">
+        <label for="cantidad" class="etiqueta">¿Cuántos kits?</label>
+        <select id="cantidad" class="control-grande">
+          <option value="1">1 kit</option>
+          <option value="2">2 kits</option>
+          <option value="3">3 kits</option>
+          <option value="4">4 kits</option>
+          <option value="5">5 kits</option>
+          <option value="6">6 kits</option>
+          <option value="7">7 kits</option>
+          <option value="8">8 kits</option>
+          <option value="9">9 kits</option>
+          <option value="10">10 kits</option>
+        </select>
+      </div>
+
+      <fieldset class="campo grupo-radio">
+        <legend class="etiqueta">¿Cómo prefieres recibirlo?</legend>
+        <label class="opcion-entrega">
+          <input type="radio" name="entrega" value="recojo" checked>
+          <span>Recojo en tienda (S/ 0.00)</span>
+        </label>
+        <label class="opcion-entrega">
+          <input type="radio" name="entrega" value="delivery">
+          <span>Delivery a domicilio</span>
+        </label>
+      </fieldset>
+
+      <div id="bloque-distrito" class="campo oculto">
+        <label for="distrito" class="etiqueta">Elige tu distrito:</label>
+        <select id="distrito" class="control-grande">
+          <!-- Se llena automáticamente desde script.js -->
+        </select>
+        <p id="nota-envio-gratis" class="nota-pequena"></p>
+      </div>
+
+      <button type="button" id="btn-ver-pedido" class="boton boton-principal">
+        Ver mi pedido
+      </button>
+    </section>
+
+    <!-- Resumen del pedido (visible tras pulsar "Ver mi pedido") -->
+    <section id="seccion-resumen" class="tarjeta tarjeta-resumen oculto" aria-live="polite">
+      <h2>Resumen de tu pedido</h2>
+      <div class="fila-resumen">
+        <span>Cantidad:</span>
+        <strong id="resumen-cantidad">1 kit</strong>
+      </div>
+      <div class="fila-resumen">
+        <span>Entrega:</span>
+        <strong id="resumen-entrega">Recojo en tienda</strong>
+      </div>
+      <div class="fila-resumen">
+        <span>Subtotal:</span>
+        <strong id="resumen-subtotal">S/ 79.90</strong>
+      </div>
+      <div class="fila-resumen">
+        <span>Envío:</span>
+        <strong id="resumen-envio">S/ 0.00</strong>
+      </div>
+      <hr class="separador">
+      <div class="fila-resumen fila-total">
+        <span>Total:</span>
+        <strong id="resumen-total">S/ 79.90</strong>
+      </div>
+
+      <a id="btn-whatsapp" class="boton boton-whatsapp" href="#" target="_blank" rel="noopener noreferrer">
+        Pedir por WhatsApp
+      </a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="aviso-legal">
+      Precios referenciales. Consulta con nuestro químico farmacéutico. Esta página no reemplaza una consulta médica.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
